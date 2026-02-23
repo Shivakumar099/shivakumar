@@ -1,0 +1,122 @@
+body {
+
+font-family: Arial;
+
+margin: 0;
+
+}
+
+
+header {
+
+background: green;
+
+color: white;
+
+padding: 15px;
+
+}
+
+
+nav a {
+
+color: white;
+
+margin: 10px;
+
+text-decoration: none;
+
+}
+
+
+.hero {
+
+text-align: center;
+
+padding: 100px;
+
+background: lightgreen;
+
+}
+
+
+button {
+
+padding: 10px;
+
+background: green;
+
+color: white;
+
+border: none;
+
+}
+
+
+.card {
+
+border: 1px solid gray;
+
+padding: 20px;
+
+margin: 20px;
+
+}/* ABOUT SECTION */
+
+.about{
+
+padding:100px 60px;
+
+background:#020617;
+
+}
+
+
+.about-container{
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+flex-wrap:wrap;
+
+}
+
+
+.about-text{
+
+max-width:500px;
+
+}
+
+
+.about-text h2{
+
+font-size:40px;
+
+margin-bottom:20px;
+
+}
+
+
+.about-text p{
+
+color:#cbd5e1;
+
+margin-bottom:15px;
+
+line-height:1.6;
+
+}
+
+
+.about-image img{
+
+border-radius:15px;
+
+box-shadow:0 10px 30px rgba(0,0,0,0.5);
+
+}
+
